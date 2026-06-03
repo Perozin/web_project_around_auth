@@ -6,7 +6,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-[![Preview do projeto](./src/assets/preview-around.png)](https://perozin.github.io/web_project_around_auth/)
+[![Preview do projeto](./src/assets/preview-around.png)](https://marcioperusin.github.io/web_project_around_auth/)
 
 > 🎯 **Clique na imagem acima para acessar o projeto publicado**  
 > 💡 **Click on the image above to access the published project**
